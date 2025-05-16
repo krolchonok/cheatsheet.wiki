@@ -42,10 +42,10 @@ sudo fdisk -l /dev/nbd0
 
 ---
 
-### 5. Смонтировать нужный раздел (обычно корневой, например `/dev/nbd0p2`)
+### 5. Смонтировать нужный раздел (обычно корневой, например `/dev/nbd0p1`)
 
 ```bash
-sudo mount /dev/nbd0p2 /mnt
+sudo mount /dev/nbd0p1 /mnt
 ```
 
 ---
